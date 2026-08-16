@@ -1,0 +1,334 @@
+/* ==========================================================
+   PULSE — Design tokens (v2: editorial, human, boutique)
+   ========================================================== */
+:root {
+  --paper: #F2EEE3;
+  --paper-warm: #EAE2CE;
+  --ink: #211E17;
+  --ink-soft: #4A4636;
+  --rust: #B5482A;
+  --rust-dark: #963A21;
+  --moss: #5B6B4F;
+  --line: #D8D0BC;
+  --muted: #7A7561;
+  --white: #FFFFFF;
+
+  --font-display: 'Instrument Serif', Georgia, serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-hand: 'Caveat', cursive;
+  --font-mono: 'JetBrains Mono', 'Courier New', monospace;
+
+  --container: 1180px;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  background: var(--paper);
+  color: var(--ink);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+img { max-width: 100%; display: block; }
+a { color: inherit; text-decoration: none; }
+ul, ol { margin: 0; padding: 0; list-style: none; }
+button { font-family: inherit; cursor: pointer; }
+h1, h2, h3, h4 { margin: 0; font-family: var(--font-display); font-weight: 400; }
+p { margin: 0; }
+
+:focus-visible { outline: 2px solid var(--rust); outline-offset: 3px; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.001ms !important; transition-duration: 0.001ms !important; scroll-behavior: auto !important; }
+}
+
+.container { width: 100%; max-width: var(--container); margin: 0 auto; padding: 0 clamp(1.25rem, 5vw, 2.5rem); }
+
+.label {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--rust);
+}
+
+.hand {
+  font-family: var(--font-hand);
+  font-size: 1.3rem;
+  color: var(--rust-dark);
+  line-height: 1.2;
+}
+
+/* ==========================================================
+   Reveal
+   ========================================================== */
+.reveal { opacity: 0; transform: translateY(16px); transition: opacity 0.6s ease, transform 0.6s ease; }
+.reveal.is-visible { opacity: 1; transform: translateY(0); }
+
+/* ==========================================================
+   Buttons — squared, inked, not SaaS pills
+   ========================================================== */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.85rem 1.5rem;
+  border: 1.5px solid var(--ink);
+  border-radius: 3px;
+  font-weight: 600;
+  font-size: 0.92rem;
+  transition: transform 0.15s ease, background 0.15s ease, color 0.15s ease;
+}
+.btn:hover { transform: translate(-1px, -1px); }
+.btn--ink { background: var(--ink); color: var(--paper); }
+.btn--ink:hover { background: var(--rust-dark); border-color: var(--rust-dark); }
+.btn--outline { background: transparent; color: var(--ink); }
+.btn--outline:hover { background: var(--ink); color: var(--paper); }
+.btn--on-dark { border-color: var(--paper); color: var(--paper); }
+.btn--on-dark:hover { background: var(--paper); color: var(--ink); }
+
+/* ==========================================================
+   Nav
+   ========================================================== */
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--paper);
+  border-bottom: 1.5px solid var(--ink);
+}
+.nav__inner {
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 1.1rem clamp(1.25rem, 5vw, 2.5rem);
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.nav__logo { font-family: var(--font-display); font-size: 1.6rem; font-style: italic; }
+.nav__links { display: none; gap: 2rem; margin: 0 auto; font-size: 0.9rem; }
+.nav__links a { position: relative; padding-bottom: 2px; }
+.nav__links a:hover { border-bottom: 1.5px solid var(--rust); }
+.nav__actions { margin-left: auto; }
+.nav__burger {
+  display: flex; flex-direction: column; justify-content: center; gap: 5px;
+  width: 32px; height: 32px; border: none; background: none; padding: 0; margin-left: auto;
+}
+.nav__burger span { display: block; height: 2px; background: var(--ink); transition: transform 0.2s ease, opacity 0.2s ease; }
+.nav__burger.is-open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+.nav__burger.is-open span:nth-child(2) { opacity: 0; }
+.nav__burger.is-open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+.nav__links.is-open {
+  display: flex; flex-direction: column;
+  position: absolute; top: 100%; left: 0; right: 0;
+  background: var(--paper); border-bottom: 1.5px solid var(--ink);
+  padding: 1rem clamp(1.25rem, 5vw, 2.5rem) 1.5rem; gap: 1rem; margin: 0;
+}
+@media (min-width: 900px) {
+  .nav__burger { display: none; }
+  .nav__links { display: flex; position: static; background: none; border: none; padding: 0; }
+}
+
+/* ==========================================================
+   Hero — asymmetric, photo collage instead of gradient blob
+   ========================================================== */
+.hero { padding: clamp(2.5rem, 7vw, 4.5rem) 0 clamp(3rem, 8vw, 5rem); }
+.hero__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2.5rem;
+  align-items: center;
+}
+@media (min-width: 960px) {
+  .hero__grid { grid-template-columns: 1.05fr 0.95fr; gap: 3rem; }
+}
+.hero__copy h1 {
+  font-size: clamp(2.4rem, 6.5vw, 4.1rem);
+  line-height: 1.04;
+  max-width: 14ch;
+  margin: 1.1rem 0 1.4rem;
+}
+.hero__copy h1 em { font-style: italic; color: var(--rust); }
+.hero__lede { font-size: 1.08rem; color: var(--ink-soft); max-width: 46ch; margin-bottom: 1.75rem; }
+.hero__actions { display: flex; align-items: center; gap: 1.25rem; flex-wrap: wrap; }
+.hero__note {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  transform: rotate(-2deg);
+}
+.hero__note svg { flex-shrink: 0; color: var(--rust-dark); }
+
+.collage { position: relative; height: clamp(320px, 42vw, 460px); }
+.polaroid {
+  position: absolute;
+  background: var(--white);
+  padding: 0.6rem 0.6rem 2.2rem;
+  box-shadow: 0 12px 28px rgba(33,30,23,0.18);
+  border-radius: 2px;
+}
+.polaroid img { width: 100%; height: 100%; object-fit: cover; filter: saturate(0.92) contrast(1.03); }
+.polaroid figcaption {
+  position: absolute;
+  bottom: 0.6rem; left: 0.6rem; right: 0.6rem;
+  font-family: var(--font-hand);
+  font-size: 1.1rem;
+  color: var(--ink-soft);
+  text-align: center;
+}
+.polaroid--1 { width: 58%; top: 0; left: 0; transform: rotate(-4deg); z-index: 2; }
+.polaroid--2 { width: 46%; bottom: 0; right: 0; transform: rotate(3deg); z-index: 3; }
+.polaroid--3 { width: 34%; top: 12%; right: 8%; transform: rotate(-6deg); z-index: 1; }
+
+/* ==========================================================
+   Client strip — plain text, not a logo marquee
+   ========================================================== */
+.client-strip { border-top: 1.5px solid var(--ink); border-bottom: 1.5px solid var(--ink); background: var(--paper-warm); }
+.client-strip__inner {
+  max-width: var(--container); margin: 0 auto; padding: 1.1rem clamp(1.25rem, 5vw, 2.5rem);
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.5rem 0.9rem;
+  font-size: 0.92rem; color: var(--ink-soft);
+}
+.client-strip__label { font-family: var(--font-mono); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); margin-right: 0.4rem; }
+.client-strip__inner span.dot { color: var(--line); }
+
+/* ==========================================================
+   Section shell
+   ========================================================== */
+.section { padding: clamp(3.5rem, 8vw, 5.5rem) 0; }
+.section--dark { background: var(--ink); color: var(--paper); }
+.section--dark .label { color: #E8935E; }
+.section--dark .muted { color: #B7B29F; }
+.section__head { max-width: 640px; margin-bottom: clamp(2rem, 5vw, 2.75rem); }
+.section__head h2 { font-size: clamp(1.9rem, 4.5vw, 2.6rem); margin-top: 0.6rem; }
+.section__desc { color: var(--ink-soft); margin-top: 0.9rem; font-size: 1rem; max-width: 58ch; }
+.section--dark .section__desc { color: #B7B29F; }
+
+/* ==========================================================
+   Services — editorial list, not icon-card grid
+   ========================================================== */
+.service-list { border-top: 1.5px solid var(--ink); }
+.service-row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.6rem;
+  padding: 1.75rem 0;
+  border-bottom: 1.5px solid var(--ink);
+}
+@media (min-width: 760px) {
+  .service-row { grid-template-columns: 90px 1fr 1.1fr; gap: 1.5rem; align-items: baseline; }
+}
+.service-row__num { font-family: var(--font-display); font-size: 1.6rem; color: var(--muted); font-style: italic; }
+.service-row h3 { font-size: 1.35rem; }
+.service-row p { color: var(--ink-soft); font-size: 0.95rem; max-width: 52ch; }
+
+/* ==========================================================
+   Process — numbered prose, not icon boxes
+   ========================================================== */
+.process-steps { display: grid; grid-template-columns: 1fr; gap: 2rem; }
+@media (min-width: 760px) { .process-steps { grid-template-columns: repeat(2, 1fr); gap: 2.5rem 3rem; } }
+.process-step { display: flex; gap: 1rem; }
+.process-step__num {
+  font-family: var(--font-display); font-style: italic; font-size: 2rem; color: #E8935E; flex-shrink: 0; line-height: 1;
+}
+.process-step h3 { font-size: 1.15rem; color: var(--paper); margin-bottom: 0.4rem; }
+.process-step p { color: #B7B29F; font-size: 0.92rem; }
+
+/* ==========================================================
+   Case studies — tilted photo cards, loose row not a grid
+   ========================================================== */
+.case-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: clamp(1.5rem, 4vw, 3rem);
+  justify-content: flex-start;
+  padding-top: 1rem;
+}
+.case-card { width: 100%; max-width: 300px; }
+.case-card__photo {
+  position: relative;
+  background: var(--white);
+  padding: 0.55rem 0.55rem 1rem;
+  box-shadow: 0 10px 24px rgba(33,30,23,0.14);
+  margin-bottom: 1rem;
+}
+.case-card:nth-child(odd) .case-card__photo { transform: rotate(-2.5deg); }
+.case-card:nth-child(even) .case-card__photo { transform: rotate(2deg); }
+.case-card__photo:hover { transform: rotate(0deg) scale(1.02); transition: transform 0.25s ease; }
+.case-card__photo img { width: 100%; aspect-ratio: 4/5; object-fit: cover; filter: saturate(0.9) contrast(1.03); }
+.case-card__tag { font-family: var(--font-mono); font-size: 0.68rem; text-transform: uppercase; color: var(--rust-dark); letter-spacing: 0.05em; }
+.case-card h3 { font-size: 1.35rem; margin: 0.4rem 0 0.5rem; }
+.case-card p { font-size: 0.9rem; color: var(--ink-soft); margin-bottom: 0.75rem; }
+.case-card__result { font-family: var(--font-hand); font-size: 1.35rem; color: var(--rust-dark); }
+
+/* ==========================================================
+   Team — real faces, first names, one-liners
+   ========================================================== */
+.team-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2rem 1.5rem; }
+@media (min-width: 760px) { .team-grid { grid-template-columns: repeat(4, 1fr); } }
+.team-member__photo { aspect-ratio: 4/5; overflow: hidden; margin-bottom: 0.9rem; background: var(--paper-warm); }
+.team-member__photo img { width: 100%; height: 100%; object-fit: cover; filter: saturate(0.9) contrast(1.02); }
+.team-member h3 { font-size: 1.15rem; }
+.team-member__role { font-family: var(--font-mono); font-size: 0.7rem; text-transform: uppercase; color: var(--muted); margin: 0.2rem 0 0.5rem; }
+.team-member p.bio { font-size: 0.87rem; color: var(--ink-soft); }
+
+/* ==========================================================
+   Pull-quote testimonial — one voice, not a card grid
+   ========================================================== */
+.pull-quote { max-width: 760px; }
+.pull-quote blockquote {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: clamp(1.5rem, 3.4vw, 2.1rem);
+  line-height: 1.35;
+  margin: 0 0 1.75rem;
+}
+.pull-quote__attr { display: flex; align-items: center; gap: 0.9rem; }
+.pull-quote__attr img { width: 46px; height: 46px; border-radius: 50%; object-fit: cover; }
+.pull-quote__name { font-weight: 700; font-size: 0.92rem; }
+.pull-quote__role { font-family: var(--font-mono); font-size: 0.72rem; color: var(--muted); }
+
+/* ==========================================================
+   Pricing — prose, not tiered SaaS cards
+   ========================================================== */
+.pricing-block {
+  border: 1.5px solid var(--ink);
+  border-radius: 4px;
+  padding: clamp(1.75rem, 4vw, 2.5rem);
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.75rem;
+}
+@media (min-width: 800px) { .pricing-block { grid-template-columns: 1.3fr 1fr; gap: 2.5rem; align-items: center; } }
+.pricing-block p { color: var(--ink-soft); font-size: 0.98rem; }
+.pricing-block strong { color: var(--ink); }
+
+/* ==========================================================
+   CTA — plain, no glow
+   ========================================================== */
+.cta { border-top: 1.5px solid var(--ink); border-bottom: 1.5px solid var(--ink); background: var(--paper-warm); }
+.cta__inner { padding: clamp(3rem, 7vw, 4.5rem) 0; text-align: left; }
+.cta h2 { font-size: clamp(2rem, 5vw, 3rem); max-width: 18ch; margin-bottom: 1rem; }
+.cta p { color: var(--ink-soft); max-width: 46ch; margin-bottom: 1.75rem; }
+
+/* ==========================================================
+   Footer
+   ========================================================== */
+.site-footer { background: var(--ink); color: var(--paper); }
+.footer__top {
+  max-width: var(--container); margin: 0 auto; padding: 3rem clamp(1.25rem, 5vw, 2.5rem) 2rem;
+  display: grid; grid-template-columns: 1fr; gap: 2rem;
+}
+@media (min-width: 700px) { .footer__top { grid-template-columns: 1.3fr 1fr 1fr; } }
+.footer__brand .nav__logo { color: var(--paper); }
+.footer__brand p { color: #B7B29F; font-size: 0.9rem; margin-top: 0.9rem; max-width: 34ch; }
+.footer__col h4 { font-family: var(--font-mono); font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 0.9rem; color: #8B8672; }
+.footer__col a, .footer__col p { display: block; font-size: 0.9rem; color: #D9D5C4; padding: 0.28rem 0; }
+.footer__bottom {
+  border-top: 1px solid #37332A; padding: 1.25rem clamp(1.25rem, 5vw, 2.5rem);
+  display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem;
+  font-family: var(--font-mono); font-size: 0.7rem; color: #8B8672;
+  max-width: var(--container); margin: 0 auto;
+}
