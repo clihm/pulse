@@ -1,304 +1,131 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Pulse - A small marketing studio, not an agency machine</title>
-<meta name="description" content="Pulse is a nine-person marketing studio. We run SEO, paid media, and lifecycle for a short list of clients at a time." />
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=Caveat:wght@500;600&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="pulse-style.css" />
-</head>
-<body>
-
-<nav class="nav">
-  <div class="nav__inner">
-    <a href="#top" class="nav__logo">Pulse</a>
-    <div class="nav__links" id="navLinks">
-      <a href="#work">Work</a>
-      <a href="#services">Services</a>
-      <a href="#team">Team</a>
-      <a href="#contact">Contact</a>
-    </div>
-    <div class="nav__actions">
-      <a href="#contact" class="btn btn--outline" style="padding:0.6rem 1.1rem; font-size:0.85rem;">Say Hello</a>
-    </div>
-    <button class="nav__burger" id="navBurger" aria-label="Open menu" aria-expanded="false">
-      <span></span><span></span><span></span>
-    </button>
-  </div>
-</nav>
-
-<main id="top">
-
-  <!-- HERO -->
-  <section class="hero">
-    <div class="container hero__grid">
-      <div class="hero__copy">
-        <span class="label reveal">A Nine-Person Studio, Lagos</span>
-        <h1 class="reveal">We do marketing the slow way, on purpose.</h1>
-        <p class="hero__lede reveal">Pulse runs SEO, paid media, and lifecycle for six clients at a time not sixty. We turn down more work than we take, so the work we take gets someone's full attention.</p>
-        <div class="hero__actions reveal">
-          <a href="#contact" class="btn btn--ink">Get in Touch</a>
-          <a href="#work" class="btn btn--outline">See Recent Work</a>
-          <span class="hero__note hand">↳ we read every email ourselves</span>
-        </div>
-      </div>
-
-      <div class="collage reveal">
-        <figure class="polaroid polaroid--1">
-          <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=600&q=80" alt="Team working around a laptop during a strategy session" loading="lazy" />
-          <figcaption>strategy day, March</figcaption>
-        </figure>
-        <figure class="polaroid polaroid--2">
-          <img src="https://images.unsplash.com/photo-1531403009284-440f080d1e12?w=500&q=80" alt="Whiteboard sketch of a campaign funnel" loading="lazy" />
-          <figcaption>funnel sketch v3</figcaption>
-        </figure>
-        <figure class="polaroid polaroid--3">
-          <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=400&q=80" alt="Close-up of hands reviewing printed analytics reports" loading="lazy" />
-          <figcaption>Q2 numbers</figcaption>
-        </figure>
-      </div>
-    </div>
-  </section>
-
-  <!-- CLIENT STRIP -->
-  <div class="client-strip">
-    <div class="client-strip__inner">
-      <span class="client-strip__label">Recently:</span>
-      <span>Orbital Analytics</span><span class="dot">·</span>
-      <span>Castle &amp; Co</span><span class="dot">·</span>
-      <span>Verve Wellness</span><span class="dot">·</span>
-      <span>Northline Footwear</span><span class="dot">·</span>
-      <span>Halo Kitchens</span>
-    </div>
-  </div>
-
-  <!-- SERVICES -->
-  <section class="section" id="services">
-    <div class="container">
-      <div class="section__head reveal">
-        <span class="label">What We Actually Do</span>
-        <h2>Four things, done properly.</h2>
-        <p class="section__desc">We used to offer eight services. We cut it to four once we noticed the same four kept doing all the work.</p>
-      </div>
-
-      <div class="service-list reveal">
-        <div class="service-row">
-          <span class="service-row__num">01</span>
-          <h3>SEO &amp; Content</h3>
-          <p>Technical fixes first, then content built around what your customers are actually typing into Google at 11pm.</p>
-        </div>
-        <div class="service-row">
-          <span class="service-row__num">02</span>
-          <h3>Paid Media</h3>
-          <p>Google and Meta, checked daily not a "set it and review monthly" arrangement. Someone is watching the spend.</p>
-        </div>
-        <div class="service-row">
-          <span class="service-row__num">03</span>
-          <h3>Lifecycle &amp; Email</h3>
-          <p>The flows that run while you sleep: welcome series, cart recovery, win-back. Usually the cheapest revenue you'll add all year.</p>
-        </div>
-        <div class="service-row">
-          <span class="service-row__num">04</span>
-          <h3>Reporting, Plainly</h3>
-          <p>One dashboard, numbers you'd actually say out loud in a board meeting. No 40-slide decks nobody reads twice.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- PROCESS (dark) -->
-  <section class="section section--dark">
-    <div class="container">
-      <div class="section__head reveal">
-        <span class="label">How a Project Starts</span>
-        <h2>Four weeks before we touch a single ad.</h2>
-        <p class="section__desc">This is slower than most agencies pitch it. We've found it's the only version that doesn't fall apart by month three.</p>
-      </div>
-      <div class="process-steps reveal">
-        <div class="process-step">
-          <span class="process-step__num">1</span>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Pulse is a marketing studio for strategy, content and campaigns that get noticed and remembered.">
+    <title>Pulse | Marketing studio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="p">
+      <header class="nav">
+        <span class="logo">pulse</span>
+        <nav class="r" style="gap:36px">
+          <a href="#work">Work</a>
+          <a href="#services">Services</a>
+          <a href="#about">About</a>
+          <a href="#">Journal</a>
+        </nav>
+        <a href="#contact" class="b w">Let’s talk</a>
+      </header>
+      <main>
+        <section class="s hero" style="padding-top:32px;padding-bottom:0">
+          <div class="g" style="align-items:end">
+            <div class="st up" style="gap:28px;padding-bottom:64px;align-self:center">
+              <h1>We make brands people feel.</h1>
+              <p style="font-size:19px;max-width:460px">Pulse is a marketing studio for strategy, content and campaigns that get noticed and remembered.</p>
+              <div class="r">
+                <a href="#contact" class="b">Start a project</a>
+                <a href="#work" class="b w">See our work</a>
+              </div>
+            </div>
+            <img class="ph" fetchpriority="high" src="https://images.pexels.com/photos/29692413/pexels-photo-29692413.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Portrait lit by neon light" style="--h:640px;border-radius:240px 240px 0 0">
+          </div>
+        </section>
+        <section class="s" style="padding-top:32px;padding-bottom:32px">
+          <div class="g4">
+            <img class="ph" loading="lazy" src="https://images.pexels.com/photos/3184356/pexels-photo-3184356.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Team collaborating in the studio" style="--h:380px;">
+            <img class="ph" loading="lazy" src="https://images.pexels.com/photos/3182779/pexels-photo-3182779.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Team working on a project" style="--h:300px;">
+            <img class="ph" loading="lazy" src="https://images.pexels.com/photos/3205570/pexels-photo-3205570.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Two colleagues brainstorming" style="--h:420px;">
+            <img class="ph" loading="lazy" src="https://images.pexels.com/photos/3183151/pexels-photo-3183151.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Team planning around a table, seen from above" style="--h:340px;">
+          </div>
+        </section>
+        <section class="s" id="about">
+          <div class="g" style="gap:64px">
+            <div style="display:grid;grid-template-columns:3fr 2fr;gap:16px;align-items:end">
+              <img class="ph" loading="lazy" src="https://images.pexels.com/photos/3184663/pexels-photo-3184663.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Studio team in discussion" style="--h:500px;">
+              <img class="ph" loading="lazy" src="https://images.pexels.com/photos/3205571/pexels-photo-3205571.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Designer sketching ideas" style="--h:300px;">
+            </div>
+            <div class="st">
+              <h2>A small senior team that works like part of yours.</h2>
+              <p>We listen first, plan with you, then make work that is clear, human and built to perform.</p>
+              <a href="#contact" class="b">Meet the studio</a>
+            </div>
+          </div>
+        </section>
+        <section class="s" style="background:#F3F4F6">
+          <h2 id="work">Featured work</h2>
+          <div class="g" style="align-items:start;gap:40px 32px">
+            <a href="#" class="st work" style="gap:10px">
+              <img class="ph" loading="lazy" src="https://images.pexels.com/photos/2816544/pexels-photo-2816544.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Model in a red beret" style="--h:460px;">
+              <h3>Maison Rouge</h3>
+              <p>A season launch told through bold portraits and short films.</p>
+              <p>Campaign, content</p>
+            </a>
+            <a href="#" class="st work" style="gap:10px">
+              <img class="ph" loading="lazy" src="https://images.pexels.com/photos/1035688/pexels-photo-1035688.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Woman wearing jewellery" style="--h:460px;">
+              <h3>Ora Jewellery</h3>
+              <p>A warmer identity and packaging for a growing jewellery label.</p>
+              <p>Branding</p>
+            </a>
+            <a href="#" class="st work" style="gap:10px">
+              <img class="ph" loading="lazy" src="https://images.pexels.com/photos/1130623/pexels-photo-1130623.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Woman wearing black-framed glasses" style="--h:460px;">
+              <h3>Lumen Eyewear</h3>
+              <p>A new online store built for quick, easy shopping on phones.</p>
+              <p>Web design</p>
+            </a>
+            <a href="#" class="st work" style="gap:10px">
+              <img class="ph" loading="lazy" src="https://images.pexels.com/photos/3182834/pexels-photo-3182834.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Team reviewing a business project" style="--h:460px;">
+              <h3>Northfield Labs</h3>
+              <p>A social and paid campaign to introduce a new product.</p>
+              <p>Social, paid media</p>
+            </a>
+          </div>
+        </section>
+        <section class="s" id="services">
+          <h2>What we do</h2>
           <div>
-            <h3>We audit what's already there</h3>
-            <p>Your current funnel, spend, and content usually a two-hour call plus a week of us poking around your analytics.</p>
+            <div class="list">
+              <h3>Brand strategy</h3>
+              <p>Positioning, messaging and identity that give you a clear voice.</p>
+            </div>
+            <div class="list">
+              <h3>Social and content</h3>
+              <p>Photo, video and copy planned around how your audience scrolls.</p>
+            </div>
+            <div class="list">
+              <h3>Paid media</h3>
+              <p>Campaigns that are tested, measured and improved.</p>
+            </div>
+            <div class="list">
+              <h3>Web and landing pages</h3>
+              <p>Fast pages that turn visitors into customers.</p>
+            </div>
           </div>
-        </div>
-        <div class="process-step">
-          <span class="process-step__num">2</span>
-          <div>
-            <h3>We write a plan you can veto</h3>
-            <p>A 90-day roadmap, one shared revenue number. If you don't like a piece of it, we redo that piece not the whole plan.</p>
+        </section>
+        <section class="s" style="background:#0E1116;color:#fff">
+          <div class="g" style="gap:64px">
+            <img class="ph" loading="lazy" src="https://images.pexels.com/photos/5270668/pexels-photo-5270668.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Client smiling in a red sweater" style="--h:480px;">
+            <div class="st">
+              <h2>“Pulse understood us quickly. The work feels like us, only clearer and braver.”</h2>
+              <p style="color:#C6CAD3">Amara Cole · Founder, Maison Rouge</p>
+            </div>
           </div>
-        </div>
-        <div class="process-step">
-          <span class="process-step__num">3</span>
-          <div>
-            <h3>We launch small, on purpose</h3>
-            <p>One channel live first. We'd rather be right about one thing than mediocre across five at once.</p>
-          </div>
-        </div>
-        <div class="process-step">
-          <span class="process-step__num">4</span>
-          <div>
-            <h3>We tell you what's actually working</h3>
-            <p>Including the parts that aren't. We've killed our own campaigns mid-month before. It happens.</p>
-          </div>
-        </div>
-      </div>
+        </section>
+        <section class="s hero" id="contact" style="justify-items:center;text-align:center">
+          <h2 style="font-size:var(--h1);line-height:1">Got a project?</h2>
+          <p>Tell us about it at hello@pulsestudio.example.</p>
+          <a href="mailto:hello@pulsestudio.example" class="b w">Let’s talk</a>
+        </section>
+      </main>
+      <footer class="r" style="justify-content:space-between;padding:40px var(--x);font-size:14px">
+        <span class="logo">pulse</span>
+        <span>Demo page: clients and quotes are fictional. Photos from Pexels.</span>
+      </footer>
     </div>
-  </section>
-
-  <!-- CASE STUDIES -->
-  <section class="section" id="work">
-    <div class="container">
-      <div class="section__head reveal">
-        <span class="label">Recent Work</span>
-        <h2>A few from the last year.</h2>
-      </div>
-
-      <div class="case-row reveal">
-        <div class="case-card">
-          <div class="case-card__photo">
-            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=700&q=80" alt="Laptop showing an ad performance dashboard" loading="lazy" />
-          </div>
-          <span class="case-card__tag">Northline · Paid Media</span>
-          <h3>Rebuilding a leaky funnel</h3>
-          <p>Their cold-to-checkout path was losing people at the third ad. We rebuilt the middle of the funnel, not the ads themselves.</p>
-          <p class="case-card__result">CAC down 34% in 11 weeks</p>
-        </div>
-
-        <div class="case-card">
-          <div class="case-card__photo">
-            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=700&q=80" alt="Two people reviewing a printed SEO report at a desk" loading="lazy" />
-          </div>
-          <span class="case-card__tag">Orbital · SEO</span>
-          <h3>Nine months, one keyword cluster</h3>
-          <p>We picked one topic area and went deep instead of wide. Slower to show up, harder to unseat once it did.</p>
-          <p class="case-card__result">Page 3 to top 3, 14 terms</p>
-        </div>
-
-        <div class="case-card">
-          <div class="case-card__photo">
-            <img src="https://images.unsplash.com/photo-1611926653458-09294b3142bf?w=700&q=80" alt="Phone screen showing an email newsletter layout" loading="lazy" />
-          </div>
-          <span class="case-card__tag">Castle &amp; Co · Lifecycle</span>
-          <h3>Email nobody was reading</h3>
-          <p>Their list was 40,000 people and 2% opens. Mostly a segmentation problem, not a copywriting one.</p>
-          <p class="case-card__result">Email became their #1 margin channel</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- TEAM -->
-  <section class="section section--dark" id="team">
-    <div class="container">
-      <div class="section__head reveal">
-        <span class="label">Who You'd Actually Talk To</span>
-        <h2>Nine of us. No account managers with 30 clients.</h2>
-      </div>
-      <div class="team-grid reveal">
-        <div class="team-member">
-          <div class="team-member__photo"><img src="https://images.unsplash.com/photo-1568602471122-7832951cc4c5?w=400&q=80" alt="Portrait of Amaka, Founder & Strategy Lead" loading="lazy" /></div>
-          <h3>Amaka</h3>
-          <p class="team-member__role">Founder, Strategy</p>
-          <p class="bio">Started Pulse after her third agency job ended in a 6am campaign fire drill. Answers her own email.</p>
-        </div>
-        <div class="team-member">
-          <div class="team-member__photo"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&q=80" alt="Portrait of Tunde, Paid Media Lead" loading="lazy" /></div>
-          <h3>Tunde</h3>
-          <p class="team-member__role">Paid Media</p>
-          <p class="bio">Checks account performance before coffee, not after. Genuinely enjoys spreadsheets, which the rest of us don't fully understand.</p>
-        </div>
-        <div class="team-member">
-          <div class="team-member__photo"><img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400&q=80" alt="Portrait of Fola, SEO & Content" loading="lazy" /></div>
-          <h3>Fọlá</h3>
-          <p class="team-member__role">SEO &amp; Content</p>
-          <p class="bio">Writes the first draft of every content brief herself before handing it off. Slower, but the briefs are better for it.</p>
-        </div>
-        <div class="team-member">
-          <div class="team-member__photo"><img src="https://images.unsplash.com/photo-1607346256330-dee7af15f7c5?w=400&q=80" alt="Portrait of Chidi, Lifecycle & Email" loading="lazy" /></div>
-          <h3>Chidi</h3>
-          <p class="team-member__role">Lifecycle &amp; Email</p>
-          <p class="bio">Has strong, occasionally loud opinions about subject lines. He's usually right about them.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- PULL QUOTE -->
-  <section class="section">
-    <div class="container">
-      <div class="pull-quote reveal">
-        <span class="label">One Client, In Their Own Words</span>
-        <blockquote>"We'd been through three agencies before Pulse. The difference wasn't a bigger strategy deck, it was that Amaka actually read our funnel data before she pitched us anything."</blockquote>
-        <div class="pull-quote__attr">
-          <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=200&q=80" alt="Portrait of Chidi E., Founder of Orbital Analytics" loading="lazy" />
-          <div>
-            <p class="pull-quote__name">Chidi E.</p>
-            <p class="pull-quote__role">Founder, Orbital Analytics</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- PRICING (prose, not tiers) -->
-  <section class="section section--dark">
-    <div class="container">
-      <div class="pricing-block reveal">
-        <div>
-          <span class="label">How We Price</span>
-          <h2 style="font-size:1.9rem; margin-top:0.6rem; color:var(--paper);">No fixed packages. We scope per project.</h2>
-          <p style="margin-top:0.9rem;">Most single-channel work starts around <strong style="color:var(--paper);">$2,400/month</strong>. A full funnel SEO, paid, and lifecycle running together usually lands between <strong style="color:var(--paper);">$5,000 and $7,500/month</strong>, depending on how much creative production is involved. We'll give you a real number after the audit call, not before.</p>
-        </div>
-        <a href="#contact" class="btn btn--on-dark">Ask About Pricing</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- CTA / CONTACT -->
-  <section class="cta" id="contact">
-    <div class="container cta__inner">
-      <span class="label reveal">Get In Touch</span>
-      <h2 class="reveal">Tell us what's not working. We'll tell you if we can help.</h2>
-      <p class="reveal">Thirty minutes, no deck. If we're not a fit, we'll say so and probably point you toward someone who is.</p>
-      <form class="reveal" data-demo-form style="display:flex; gap:0.9rem; flex-wrap:wrap;">
-        <a href="mailto:hello@pulsestudio.co" class="btn btn--ink">hello@pulsestudio.co</a>
-        <a href="tel:+2348001234567" class="btn btn--outline">+234 800 123 4567</a>
-      </form>
-    </div>
-  </section>
-
-</main>
-
-<footer class="site-footer">
-  <div class="footer__top">
-    <div class="footer__brand">
-      <a href="#top" class="nav__logo">Pulse</a>
-      <p>A nine-person marketing studio working out of Yaba, Lagos. We take on a handful of clients at a time, on purpose.</p>
-    </div>
-    <div class="footer__col">
-      <h4>Studio</h4>
-      <a href="#work">Recent Work</a>
-      <a href="#services">Services</a>
-      <a href="#team">Team</a>
-      <a href="#contact">Contact</a>
-    </div>
-    <div class="footer__col">
-      <h4>Reach Us</h4>
-      <p>hello@pulsestudio.co</p>
-      <p>+234 800 123 4567</p>
-      <p>Yaba, Lagos</p>
-    </div>
-  </div>
-  <div class="footer__bottom">
-    <p>© 2026 Pulse Studio.</p>
-    <p>Built for demo purposes.</p>
-  </div>
-</footer>
-
-<script src="pulse-script.js"></script>
-</body>
+  </body>
 </html>
